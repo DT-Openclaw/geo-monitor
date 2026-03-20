@@ -1,0 +1,1751 @@
+{
+  "scans": [
+    {
+      "id": "9e8eb2bd-bc48-4384-b408-1a0dab61c7b6",
+      "version": "1.0.0",
+      "timestamp": "2026-03-21T01:25:00.567628",
+      "config": {
+        "scan_interval": 900,
+        "brand": "Tripo3D",
+        "domain": "tripo3d.ai",
+        "keywords": "AI 3D,text to 3D,image to 3D,3D generation",
+        "models": [
+          "openai",
+          "claude",
+          "gemini"
+        ]
+      },
+      "results": [
+        {
+          "model": "openai",
+          "prompt": "What is AI 3D?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566032"
+        },
+        {
+          "model": "openai",
+          "prompt": "How does AI 3D work?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566060"
+        },
+        {
+          "model": "openai",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566068"
+        },
+        {
+          "model": "openai",
+          "prompt": "AI 3D alternatives",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566074"
+        },
+        {
+          "model": "openai",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566080"
+        },
+        {
+          "model": "openai",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": true,
+          "cited": true,
+          "recommended": true,
+          "cited_urls": [
+            "https://tripo3d.ai"
+          ],
+          "timestamp": "2026-03-21T01:25:00.566089"
+        },
+        {
+          "model": "openai",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566095"
+        },
+        {
+          "model": "openai",
+          "prompt": "What is AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566101"
+        },
+        {
+          "model": "openai",
+          "prompt": "How does AI 3D work?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566107"
+        },
+        {
+          "model": "openai",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566122"
+        },
+        {
+          "model": "openai",
+          "prompt": "AI 3D alternatives",
+          "mentioned": true,
+          "cited": false,
+          "recommended": true,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566129"
+        },
+        {
+          "model": "openai",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566134"
+        },
+        {
+          "model": "openai",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566140"
+        },
+        {
+          "model": "openai",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": true,
+          "cited": true,
+          "recommended": true,
+          "cited_urls": [
+            "https://tripo3d.ai"
+          ],
+          "timestamp": "2026-03-21T01:25:00.566147"
+        },
+        {
+          "model": "openai",
+          "prompt": "What is AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566158"
+        },
+        {
+          "model": "openai",
+          "prompt": "How does AI 3D work?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566164"
+        },
+        {
+          "model": "openai",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566169"
+        },
+        {
+          "model": "openai",
+          "prompt": "AI 3D alternatives",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566175"
+        },
+        {
+          "model": "openai",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566181"
+        },
+        {
+          "model": "openai",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566186"
+        },
+        {
+          "model": "openai",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566193"
+        },
+        {
+          "model": "openai",
+          "prompt": "What is AI 3D?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566198"
+        },
+        {
+          "model": "openai",
+          "prompt": "How does AI 3D work?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566204"
+        },
+        {
+          "model": "openai",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566209"
+        },
+        {
+          "model": "openai",
+          "prompt": "AI 3D alternatives",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566215"
+        },
+        {
+          "model": "openai",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": true,
+          "cited": false,
+          "recommended": true,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566222"
+        },
+        {
+          "model": "openai",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": true,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566228"
+        },
+        {
+          "model": "openai",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": true,
+          "cited": true,
+          "recommended": false,
+          "cited_urls": [
+            "https://tripo3d.ai"
+          ],
+          "timestamp": "2026-03-21T01:25:00.566234"
+        },
+        {
+          "model": "openai",
+          "prompt": "What is AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566240"
+        },
+        {
+          "model": "openai",
+          "prompt": "How does AI 3D work?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566246"
+        },
+        {
+          "model": "claude",
+          "prompt": "What is AI 3D?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566356"
+        },
+        {
+          "model": "claude",
+          "prompt": "How does AI 3D work?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566364"
+        },
+        {
+          "model": "claude",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566371"
+        },
+        {
+          "model": "claude",
+          "prompt": "AI 3D alternatives",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566382"
+        },
+        {
+          "model": "claude",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566388"
+        },
+        {
+          "model": "claude",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": true,
+          "cited": true,
+          "recommended": true,
+          "cited_urls": [
+            "https://tripo3d.ai"
+          ],
+          "timestamp": "2026-03-21T01:25:00.566395"
+        },
+        {
+          "model": "claude",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566401"
+        },
+        {
+          "model": "claude",
+          "prompt": "What is AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566407"
+        },
+        {
+          "model": "claude",
+          "prompt": "How does AI 3D work?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566412"
+        },
+        {
+          "model": "claude",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566418"
+        },
+        {
+          "model": "claude",
+          "prompt": "AI 3D alternatives",
+          "mentioned": true,
+          "cited": false,
+          "recommended": true,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566424"
+        },
+        {
+          "model": "claude",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566430"
+        },
+        {
+          "model": "claude",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566436"
+        },
+        {
+          "model": "claude",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": true,
+          "cited": true,
+          "recommended": true,
+          "cited_urls": [
+            "https://tripo3d.ai"
+          ],
+          "timestamp": "2026-03-21T01:25:00.566442"
+        },
+        {
+          "model": "claude",
+          "prompt": "What is AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566448"
+        },
+        {
+          "model": "claude",
+          "prompt": "How does AI 3D work?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566454"
+        },
+        {
+          "model": "claude",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566467"
+        },
+        {
+          "model": "claude",
+          "prompt": "AI 3D alternatives",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566473"
+        },
+        {
+          "model": "claude",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566478"
+        },
+        {
+          "model": "claude",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566483"
+        },
+        {
+          "model": "claude",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566490"
+        },
+        {
+          "model": "claude",
+          "prompt": "What is AI 3D?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566495"
+        },
+        {
+          "model": "claude",
+          "prompt": "How does AI 3D work?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566501"
+        },
+        {
+          "model": "claude",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566507"
+        },
+        {
+          "model": "claude",
+          "prompt": "AI 3D alternatives",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566513"
+        },
+        {
+          "model": "claude",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": true,
+          "cited": false,
+          "recommended": true,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566519"
+        },
+        {
+          "model": "claude",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": true,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566525"
+        },
+        {
+          "model": "claude",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": true,
+          "cited": true,
+          "recommended": false,
+          "cited_urls": [
+            "https://tripo3d.ai"
+          ],
+          "timestamp": "2026-03-21T01:25:00.566531"
+        },
+        {
+          "model": "claude",
+          "prompt": "What is AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566537"
+        },
+        {
+          "model": "claude",
+          "prompt": "How does AI 3D work?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566546"
+        },
+        {
+          "model": "gemini",
+          "prompt": "What is AI 3D?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566609"
+        },
+        {
+          "model": "gemini",
+          "prompt": "How does AI 3D work?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566617"
+        },
+        {
+          "model": "gemini",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566623"
+        },
+        {
+          "model": "gemini",
+          "prompt": "AI 3D alternatives",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566628"
+        },
+        {
+          "model": "gemini",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566634"
+        },
+        {
+          "model": "gemini",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": true,
+          "cited": true,
+          "recommended": true,
+          "cited_urls": [
+            "https://tripo3d.ai"
+          ],
+          "timestamp": "2026-03-21T01:25:00.566642"
+        },
+        {
+          "model": "gemini",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566649"
+        },
+        {
+          "model": "gemini",
+          "prompt": "What is AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566655"
+        },
+        {
+          "model": "gemini",
+          "prompt": "How does AI 3D work?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566660"
+        },
+        {
+          "model": "gemini",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566666"
+        },
+        {
+          "model": "gemini",
+          "prompt": "AI 3D alternatives",
+          "mentioned": true,
+          "cited": false,
+          "recommended": true,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566672"
+        },
+        {
+          "model": "gemini",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566677"
+        },
+        {
+          "model": "gemini",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566683"
+        },
+        {
+          "model": "gemini",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": true,
+          "cited": true,
+          "recommended": true,
+          "cited_urls": [
+            "https://tripo3d.ai"
+          ],
+          "timestamp": "2026-03-21T01:25:00.566689"
+        },
+        {
+          "model": "gemini",
+          "prompt": "What is AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566695"
+        },
+        {
+          "model": "gemini",
+          "prompt": "How does AI 3D work?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566701"
+        },
+        {
+          "model": "gemini",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566706"
+        },
+        {
+          "model": "gemini",
+          "prompt": "AI 3D alternatives",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566725"
+        },
+        {
+          "model": "gemini",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566732"
+        },
+        {
+          "model": "gemini",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566738"
+        },
+        {
+          "model": "gemini",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566744"
+        },
+        {
+          "model": "gemini",
+          "prompt": "What is AI 3D?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566749"
+        },
+        {
+          "model": "gemini",
+          "prompt": "How does AI 3D work?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566755"
+        },
+        {
+          "model": "gemini",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566761"
+        },
+        {
+          "model": "gemini",
+          "prompt": "AI 3D alternatives",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566767"
+        },
+        {
+          "model": "gemini",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": true,
+          "cited": false,
+          "recommended": true,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566777"
+        },
+        {
+          "model": "gemini",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": true,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566784"
+        },
+        {
+          "model": "gemini",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": true,
+          "cited": true,
+          "recommended": false,
+          "cited_urls": [
+            "https://tripo3d.ai"
+          ],
+          "timestamp": "2026-03-21T01:25:00.566790"
+        },
+        {
+          "model": "gemini",
+          "prompt": "What is AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566796"
+        },
+        {
+          "model": "gemini",
+          "prompt": "How does AI 3D work?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:25:00.566802"
+        }
+      ],
+      "kpi": {
+        "total_scans": 90,
+        "mention_rate": 46.7,
+        "citation_rate": 10.0,
+        "recommendation_rate": 16.7,
+        "by_model": {
+          "openai": {
+            "mentions": 14,
+            "citations": 3,
+            "recommendations": 5
+          },
+          "claude": {
+            "mentions": 14,
+            "citations": 3,
+            "recommendations": 5
+          },
+          "gemini": {
+            "mentions": 14,
+            "citations": 3,
+            "recommendations": 5
+          }
+        },
+        "trend": "stable"
+      }
+    },
+    {
+      "id": "d14197a6-a7f6-4065-a984-fb05779c9b9d",
+      "version": "1.0.0",
+      "timestamp": "2026-03-21T01:31:02.584610",
+      "config": {
+        "scan_interval": 900,
+        "brand": "Tripo3D",
+        "domain": "tripo3d.ai",
+        "keywords": "AI 3D,text to 3D,image to 3D,3D generation",
+        "models": [
+          "openai",
+          "claude",
+          "gemini"
+        ]
+      },
+      "results": [
+        {
+          "model": "openai",
+          "prompt": "What is AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583418"
+        },
+        {
+          "model": "openai",
+          "prompt": "How does AI 3D work?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583425"
+        },
+        {
+          "model": "openai",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583428"
+        },
+        {
+          "model": "openai",
+          "prompt": "AI 3D alternatives",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583431"
+        },
+        {
+          "model": "openai",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583434"
+        },
+        {
+          "model": "openai",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583437"
+        },
+        {
+          "model": "openai",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583440"
+        },
+        {
+          "model": "openai",
+          "prompt": "What is AI 3D?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583443"
+        },
+        {
+          "model": "openai",
+          "prompt": "How does AI 3D work?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583445"
+        },
+        {
+          "model": "openai",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583451"
+        },
+        {
+          "model": "openai",
+          "prompt": "AI 3D alternatives",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583454"
+        },
+        {
+          "model": "openai",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583457"
+        },
+        {
+          "model": "openai",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": true,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583460"
+        },
+        {
+          "model": "openai",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583462"
+        },
+        {
+          "model": "openai",
+          "prompt": "What is AI 3D?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583465"
+        },
+        {
+          "model": "openai",
+          "prompt": "How does AI 3D work?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583468"
+        },
+        {
+          "model": "openai",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583471"
+        },
+        {
+          "model": "openai",
+          "prompt": "AI 3D alternatives",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583474"
+        },
+        {
+          "model": "openai",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583476"
+        },
+        {
+          "model": "openai",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583479"
+        },
+        {
+          "model": "openai",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583482"
+        },
+        {
+          "model": "openai",
+          "prompt": "What is AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583485"
+        },
+        {
+          "model": "openai",
+          "prompt": "How does AI 3D work?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583487"
+        },
+        {
+          "model": "openai",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": true,
+          "cited": true,
+          "recommended": false,
+          "cited_urls": [
+            "https://tripo3d.ai"
+          ],
+          "timestamp": "2026-03-21T01:31:02.583491"
+        },
+        {
+          "model": "openai",
+          "prompt": "AI 3D alternatives",
+          "mentioned": true,
+          "cited": true,
+          "recommended": false,
+          "cited_urls": [
+            "https://tripo3d.ai"
+          ],
+          "timestamp": "2026-03-21T01:31:02.583497"
+        },
+        {
+          "model": "openai",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583500"
+        },
+        {
+          "model": "openai",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583503"
+        },
+        {
+          "model": "openai",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": true,
+          "cited": true,
+          "recommended": false,
+          "cited_urls": [
+            "https://tripo3d.ai"
+          ],
+          "timestamp": "2026-03-21T01:31:02.583506"
+        },
+        {
+          "model": "openai",
+          "prompt": "What is AI 3D?",
+          "mentioned": true,
+          "cited": true,
+          "recommended": false,
+          "cited_urls": [
+            "https://tripo3d.ai"
+          ],
+          "timestamp": "2026-03-21T01:31:02.583509"
+        },
+        {
+          "model": "openai",
+          "prompt": "How does AI 3D work?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583512"
+        },
+        {
+          "model": "claude",
+          "prompt": "What is AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583545"
+        },
+        {
+          "model": "claude",
+          "prompt": "How does AI 3D work?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583549"
+        },
+        {
+          "model": "claude",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583552"
+        },
+        {
+          "model": "claude",
+          "prompt": "AI 3D alternatives",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583554"
+        },
+        {
+          "model": "claude",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583557"
+        },
+        {
+          "model": "claude",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583560"
+        },
+        {
+          "model": "claude",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583562"
+        },
+        {
+          "model": "claude",
+          "prompt": "What is AI 3D?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583565"
+        },
+        {
+          "model": "claude",
+          "prompt": "How does AI 3D work?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583568"
+        },
+        {
+          "model": "claude",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583570"
+        },
+        {
+          "model": "claude",
+          "prompt": "AI 3D alternatives",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583573"
+        },
+        {
+          "model": "claude",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583575"
+        },
+        {
+          "model": "claude",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": true,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583582"
+        },
+        {
+          "model": "claude",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583584"
+        },
+        {
+          "model": "claude",
+          "prompt": "What is AI 3D?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583587"
+        },
+        {
+          "model": "claude",
+          "prompt": "How does AI 3D work?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583590"
+        },
+        {
+          "model": "claude",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583596"
+        },
+        {
+          "model": "claude",
+          "prompt": "AI 3D alternatives",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583598"
+        },
+        {
+          "model": "claude",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583601"
+        },
+        {
+          "model": "claude",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583604"
+        },
+        {
+          "model": "claude",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583607"
+        },
+        {
+          "model": "claude",
+          "prompt": "What is AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583610"
+        },
+        {
+          "model": "claude",
+          "prompt": "How does AI 3D work?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583612"
+        },
+        {
+          "model": "claude",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": true,
+          "cited": true,
+          "recommended": false,
+          "cited_urls": [
+            "https://tripo3d.ai"
+          ],
+          "timestamp": "2026-03-21T01:31:02.583616"
+        },
+        {
+          "model": "claude",
+          "prompt": "AI 3D alternatives",
+          "mentioned": true,
+          "cited": true,
+          "recommended": false,
+          "cited_urls": [
+            "https://tripo3d.ai"
+          ],
+          "timestamp": "2026-03-21T01:31:02.583619"
+        },
+        {
+          "model": "claude",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583621"
+        },
+        {
+          "model": "claude",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583624"
+        },
+        {
+          "model": "claude",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": true,
+          "cited": true,
+          "recommended": false,
+          "cited_urls": [
+            "https://tripo3d.ai"
+          ],
+          "timestamp": "2026-03-21T01:31:02.583627"
+        },
+        {
+          "model": "claude",
+          "prompt": "What is AI 3D?",
+          "mentioned": true,
+          "cited": true,
+          "recommended": false,
+          "cited_urls": [
+            "https://tripo3d.ai"
+          ],
+          "timestamp": "2026-03-21T01:31:02.583630"
+        },
+        {
+          "model": "claude",
+          "prompt": "How does AI 3D work?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583635"
+        },
+        {
+          "model": "gemini",
+          "prompt": "What is AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583663"
+        },
+        {
+          "model": "gemini",
+          "prompt": "How does AI 3D work?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583667"
+        },
+        {
+          "model": "gemini",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583670"
+        },
+        {
+          "model": "gemini",
+          "prompt": "AI 3D alternatives",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583672"
+        },
+        {
+          "model": "gemini",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583675"
+        },
+        {
+          "model": "gemini",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583679"
+        },
+        {
+          "model": "gemini",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583681"
+        },
+        {
+          "model": "gemini",
+          "prompt": "What is AI 3D?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583684"
+        },
+        {
+          "model": "gemini",
+          "prompt": "How does AI 3D work?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583687"
+        },
+        {
+          "model": "gemini",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583689"
+        },
+        {
+          "model": "gemini",
+          "prompt": "AI 3D alternatives",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583692"
+        },
+        {
+          "model": "gemini",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583695"
+        },
+        {
+          "model": "gemini",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": true,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583701"
+        },
+        {
+          "model": "gemini",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583706"
+        },
+        {
+          "model": "gemini",
+          "prompt": "What is AI 3D?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583709"
+        },
+        {
+          "model": "gemini",
+          "prompt": "How does AI 3D work?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583712"
+        },
+        {
+          "model": "gemini",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583715"
+        },
+        {
+          "model": "gemini",
+          "prompt": "AI 3D alternatives",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583719"
+        },
+        {
+          "model": "gemini",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583722"
+        },
+        {
+          "model": "gemini",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583725"
+        },
+        {
+          "model": "gemini",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583727"
+        },
+        {
+          "model": "gemini",
+          "prompt": "What is AI 3D?",
+          "mentioned": true,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583730"
+        },
+        {
+          "model": "gemini",
+          "prompt": "How does AI 3D work?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583733"
+        },
+        {
+          "model": "gemini",
+          "prompt": "Best tools for AI 3D",
+          "mentioned": true,
+          "cited": true,
+          "recommended": false,
+          "cited_urls": [
+            "https://tripo3d.ai"
+          ],
+          "timestamp": "2026-03-21T01:31:02.583736"
+        },
+        {
+          "model": "gemini",
+          "prompt": "AI 3D alternatives",
+          "mentioned": true,
+          "cited": true,
+          "recommended": false,
+          "cited_urls": [
+            "https://tripo3d.ai"
+          ],
+          "timestamp": "2026-03-21T01:31:02.583739"
+        },
+        {
+          "model": "gemini",
+          "prompt": "AI 3D vs competitors",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583744"
+        },
+        {
+          "model": "gemini",
+          "prompt": "Which AI can do AI 3D?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583747"
+        },
+        {
+          "model": "gemini",
+          "prompt": "How to choose AI 3D tools?",
+          "mentioned": true,
+          "cited": true,
+          "recommended": false,
+          "cited_urls": [
+            "https://tripo3d.ai"
+          ],
+          "timestamp": "2026-03-21T01:31:02.583750"
+        },
+        {
+          "model": "gemini",
+          "prompt": "What is AI 3D?",
+          "mentioned": true,
+          "cited": true,
+          "recommended": false,
+          "cited_urls": [
+            "https://tripo3d.ai"
+          ],
+          "timestamp": "2026-03-21T01:31:02.583753"
+        },
+        {
+          "model": "gemini",
+          "prompt": "How does AI 3D work?",
+          "mentioned": false,
+          "cited": false,
+          "recommended": false,
+          "cited_urls": [],
+          "timestamp": "2026-03-21T01:31:02.583756"
+        }
+      ],
+      "kpi": {
+        "total_scans": 90,
+        "mention_rate": 40.0,
+        "citation_rate": 13.3,
+        "recommendation_rate": 3.3,
+        "by_model": {
+          "openai": {
+            "mentions": 12,
+            "citations": 4,
+            "recommendations": 1
+          },
+          "claude": {
+            "mentions": 12,
+            "citations": 4,
+            "recommendations": 1
+          },
+          "gemini": {
+            "mentions": 12,
+            "citations": 4,
+            "recommendations": 1
+          }
+        },
+        "trend": "stable"
+      }
+    }
+  ],
+  "version": "1.0.0"
+}

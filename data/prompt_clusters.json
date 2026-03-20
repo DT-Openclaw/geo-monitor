@@ -1,0 +1,190 @@
+{
+  "info": [
+    {
+      "id": "940b0b32-bd16-420e-9c3d-cf91a840ff2f",
+      "prompt": "What is 3d?",
+      "bucket": "info",
+      "intent_type": "info",
+      "stage": "awareness",
+      "priority": "P0",
+      "owner_page": "/what-is-tripo3d"
+    },
+    {
+      "id": "3628036b-94be-414c-990e-2477f9031588",
+      "prompt": "How does ai 3d work?",
+      "bucket": "info",
+      "intent_type": "info",
+      "stage": "awareness",
+      "priority": "P0",
+      "owner_page": "/what-is-tripo3d"
+    },
+    {
+      "id": "c4574c20-304b-4af9-987f-11c2de46ed47",
+      "prompt": "Why use text to 3d?",
+      "bucket": "info",
+      "intent_type": "info",
+      "stage": "awareness",
+      "priority": "P0",
+      "owner_page": "/what-is-tripo3d"
+    },
+    {
+      "id": "a72b4869-49a6-4fe4-8812-9215cc0e16d3",
+      "prompt": "How to choose ai 3d tools?",
+      "bucket": "info",
+      "intent_type": "info",
+      "stage": "awareness",
+      "priority": "P0",
+      "owner_page": "/what-is-tripo3d"
+    },
+    {
+      "id": "c33b3437-71e8-4b0b-aa4f-29a9370311b3",
+      "prompt": "What is text to 3d?",
+      "bucket": "info",
+      "intent_type": "info",
+      "stage": "awareness",
+      "priority": "P0",
+      "owner_page": "/what-is-tripo3d"
+    },
+    {
+      "id": "3e129d0f-01af-462a-90a7-8c8648e22289",
+      "prompt": "How does image to 3d work?",
+      "bucket": "info",
+      "intent_type": "info",
+      "stage": "awareness",
+      "priority": "P0",
+      "owner_page": "/what-is-tripo3d"
+    },
+    {
+      "id": "3ee1394d-7ed8-49cf-9d2e-8434be8764f8",
+      "prompt": "Why use 3d?",
+      "bucket": "info",
+      "intent_type": "info",
+      "stage": "awareness",
+      "priority": "P0",
+      "owner_page": "/what-is-tripo3d"
+    },
+    {
+      "id": "8ba0d791-9a1d-4eca-a422-aca62b8aabd7",
+      "prompt": "How to choose image to 3d tools?",
+      "bucket": "info",
+      "intent_type": "info",
+      "stage": "awareness",
+      "priority": "P0",
+      "owner_page": "/what-is-tripo3d"
+    }
+  ],
+  "decision": [
+    {
+      "id": "9be5217f-e29d-4e87-bb4a-869bd540d2a6",
+      "prompt": "Best tools for image to 3d",
+      "bucket": "decision",
+      "intent_type": "decision",
+      "stage": "consideration",
+      "priority": "P0",
+      "owner_page": "/best-ai-3d-tools"
+    },
+    {
+      "id": "4a8e2443-6d74-4e5f-b4c6-580e5652a4d4",
+      "prompt": "Which AI can do 3d?",
+      "bucket": "decision",
+      "intent_type": "decision",
+      "stage": "consideration",
+      "priority": "P0",
+      "owner_page": "/best-ai-3d-tools"
+    },
+    {
+      "id": "6bf1320e-030b-45db-b32e-eb7242968a89",
+      "prompt": "Best tools for ai 3d",
+      "bucket": "decision",
+      "intent_type": "decision",
+      "stage": "consideration",
+      "priority": "P0",
+      "owner_page": "/best-ai-3d-tools"
+    },
+    {
+      "id": "205f6501-b6ee-41a1-bdf7-1da1bb09a409",
+      "prompt": "Which AI can do text to 3d?",
+      "bucket": "decision",
+      "intent_type": "decision",
+      "stage": "consideration",
+      "priority": "P0",
+      "owner_page": "/best-ai-3d-tools"
+    }
+  ],
+  "comparison": [
+    {
+      "id": "8914e78b-abab-4d3a-af24-471793a6250c",
+      "prompt": "3d alternatives",
+      "bucket": "comparison",
+      "intent_type": "comparison",
+      "stage": "consideration",
+      "priority": "P0",
+      "owner_page": "/tripo3d-vs-meshy"
+    },
+    {
+      "id": "f768a3d3-fbd9-42a2-b978-5131b2248558",
+      "prompt": "ai 3d vs competitors",
+      "bucket": "comparison",
+      "intent_type": "comparison",
+      "stage": "consideration",
+      "priority": "P0",
+      "owner_page": "/tripo3d-vs-meshy"
+    },
+    {
+      "id": "339e8ab6-363f-46ea-9fcc-58ff4e41cdcd",
+      "prompt": "text to 3d alternatives",
+      "bucket": "comparison",
+      "intent_type": "comparison",
+      "stage": "consideration",
+      "priority": "P0",
+      "owner_page": "/tripo3d-vs-meshy"
+    },
+    {
+      "id": "c8a45738-a36d-4e87-b97c-da8720781add",
+      "prompt": "image to 3d vs competitors",
+      "bucket": "comparison",
+      "intent_type": "comparison",
+      "stage": "consideration",
+      "priority": "P0",
+      "owner_page": "/tripo3d-vs-meshy"
+    }
+  ],
+  "usecase": [
+    {
+      "id": "f644e983-c0c8-46b4-b958-bf023fe81a64",
+      "prompt": "Is text to 3d good for game assets?",
+      "bucket": "usecase",
+      "intent_type": "usecase",
+      "stage": "consideration",
+      "priority": "P0",
+      "owner_page": "/ai-3d-for-game-assets"
+    },
+    {
+      "id": "2d413474-b0bb-4766-8ac7-b2598cfc7cd3",
+      "prompt": "Is image to 3d good for e-commerce?",
+      "bucket": "usecase",
+      "intent_type": "usecase",
+      "stage": "consideration",
+      "priority": "P0",
+      "owner_page": "/ai-3d-for-game-assets"
+    },
+    {
+      "id": "278750ac-8580-4b54-9c3e-ead304a87a13",
+      "prompt": "Is 3d good for game assets?",
+      "bucket": "usecase",
+      "intent_type": "usecase",
+      "stage": "consideration",
+      "priority": "P0",
+      "owner_page": "/ai-3d-for-game-assets"
+    },
+    {
+      "id": "b16cdea7-67a2-449b-bdc5-50f3485f3e34",
+      "prompt": "Is ai 3d good for e-commerce?",
+      "bucket": "usecase",
+      "intent_type": "usecase",
+      "stage": "consideration",
+      "priority": "P0",
+      "owner_page": "/ai-3d-for-game-assets"
+    }
+  ]
+}

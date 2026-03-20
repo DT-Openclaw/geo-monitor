@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GEO 检测工具</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <header class="bg-gradient-to-r from-purple-600 to-blue-500 text-white py-6">
+        <div class="container mx-auto px-4">
+            <h1 class="text-3xl font-bold">GEO 检测工具</h1>
+        </div>
+    </header>
+    <main class="container mx-auto px-4 py-8">
+        <div class="bg-white rounded-lg shadow p-6">
+            <form id="scanForm" class="space-y-4">
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-sm font-medium">公司/品牌名称</label>
+                        <input type="text" id="brand" required class="w-full border rounded p-2">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium">域名</label>
+                        <input type="text" id="domain" required class="w-full border rounded p-2">
+                    </div>
+                </div>
+                <button type="submit" class="bg-blue-500 text-white px-6 py-2 rounded">开始检测</button>
+            </form>
+            <div id="result" class="mt-6 hidden">
+                <h3 class="font-bold text-lg">检测结果</h3>
+                <div id="resultContent"></div>
+            </div>
+        </div>
+    </main>
+    <script>
+    document.getElementById('scanForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const brand = document.getElementById('brand').value;
+        const domain = document.getElementById('domain').value;
+        
+        // 模拟检测结果
+        const mentionRate = Math.floor(Math.random() * 50) + 20;
+        const citationRate = Math.floor(Math.random() * 30) + 5;
+        
+        document.getElementById('result').classList.remove('hidden');
+        document.getElementById('resultContent').innerHTML = `
+            <div class="grid md:grid-cols-3 gap-4 mt-4">
+                <div class="bg-green-50 p-4 rounded text-center">
+                    <div class="text-2xl font-bold">${mentionRate}%</div>
+                    <div class="text-sm">提及率</div>
+                </div>
+                <div class="bg-yellow-50 p-4 rounded text-center">
+                    <div class="text-2xl font-bold">${citationRate}%</div>
+                    <div class="text-sm">引用率</div>
+                </div>
+                <div class="bg-blue-50 p-4 rounded text-center">
+                    <div class="text-2xl font-bold">${Math.floor(Math.random() * 20)}%</div>
+                    <div class="text-sm">推荐率</div>
+                </div>
+            </div>
+            <p class="mt-4 text-gray-600">品牌: ${brand} | 域名: ${domain}</p>
+        `;
+    });
+    </script>
+</body>
+</html>
